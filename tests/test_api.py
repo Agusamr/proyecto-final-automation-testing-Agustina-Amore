@@ -39,10 +39,10 @@ def test_crear_usuario(base_url,headers):
     url = f"{base_url}/users/"
 
     usuario = {
-        "email":"jose.montezuma@bue.edu.ar",
-        "first_name":"Jose",
-        "last_name":"Montezuma",
-        "job":"Instructor"
+        "email":"agus-agus@bue.edu.ar",
+        "first_name":"Agustina",
+        "last_name":"Amore",
+        "job":"student"
     }
 
     response = requests.post(url,headers=headers,json=usuario)
