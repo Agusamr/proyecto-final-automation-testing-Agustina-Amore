@@ -1,0 +1,52 @@
+2026-12-02 20:21:40,383 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:21:41,351 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:21:41,830 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:21:41,896 INFO talento_tech - Login exitoso
+2026-12-02 20:21:45,691 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:21:46,307 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:21:46,607 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:21:46,724 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Desktop\proyecto-final-automation-testing-Agustina-Amore\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacewww" in error
+AssertionError: assert 'Epic sadfacewww' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:21:55,565 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:21:56,073 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:21:56,316 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:21:56,351 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Desktop\proyecto-final-automation-testing-Agustina-Amore\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacewww" in error
+AssertionError: assert 'Epic sadfacewww' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:22:05,358 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:22:05,871 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:22:06,131 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:22:06,174 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Desktop\proyecto-final-automation-testing-Agustina-Amore\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacewww" in error
+AssertionError: assert 'Epic sadfacewww' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:22:10,018 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:22:10,629 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:22:10,965 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:22:11,028 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Desktop\proyecto-final-automation-testing-Agustina-Amore\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacewww" in error
+AssertionError: assert 'Epic sadfacewww' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:22:19,740 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:22:20,248 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:22:20,502 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:22:20,535 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Desktop\proyecto-final-automation-testing-Agustina-Amore\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacewww" in error
+AssertionError: assert 'Epic sadfacewww' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:22:29,429 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:22:29,937 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:22:30,195 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:22:30,230 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Desktop\proyecto-final-automation-testing-Agustina-Amore\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacewww" in error
+AssertionError: assert 'Epic sadfacewww' in 'Epic sadface: Username and password do not match any user in this service'
